@@ -11,23 +11,23 @@ public class Mecanum {
 
     //Constructor
     public Mecanum(HardwareMap hw) {
-        frontLeft = hw.get(DcMotorEx.class, "BR"); // TODO
+        frontLeft = hw.get(DcMotorEx.class, "FL"); // TODO
         frontRight = hw.get(DcMotorEx.class, "FR"); // TODO
         backLeft = hw.get(DcMotorEx.class, "BL"); // TODO
-        backRight = hw.get(DcMotorEx.class, "FL"); // TODO
+        backRight = hw.get(DcMotorEx.class, "BR"); // TODO
 
 
         frontLeft.setDirection(DcMotorSimple.Direction.FORWARD); // TODO
-        backLeft.setDirection(DcMotorSimple.Direction.FORWARD); // TODO
+        backLeft.setDirection(DcMotorSimple.Direction.REVERSE); // TODO
         frontRight.setDirection(DcMotorSimple.Direction.REVERSE); // TODO
-        backRight.setDirection(DcMotorSimple.Direction.REVERSE); // TODO
+        backRight.setDirection(DcMotorSimple.Direction.FORWARD); // TODO
 
 
         imu = hw.get(IMU.class, "imu");
 
         IMU.Parameters parameters = new IMU.Parameters(new RevHubOrientationOnRobot(
-                RevHubOrientationOnRobot.LogoFacingDirection.UP,  //TODO
-                RevHubOrientationOnRobot.UsbFacingDirection.BACKWARD)); // TODO
+                RevHubOrientationOnRobot.LogoFacingDirection.BACKWARD,  //TODO
+                RevHubOrientationOnRobot.UsbFacingDirection.UP)); // TODO
         imu.initialize(parameters);
     }
 
