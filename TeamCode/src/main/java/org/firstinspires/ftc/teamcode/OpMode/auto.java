@@ -7,7 +7,7 @@ import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.DcMotorSimple;
 
-@Autonomous(name = "Forward Auto")
+@Autonomous(name = "YEET Auto")
 public class auto extends LinearOpMode {
 
     @Override
